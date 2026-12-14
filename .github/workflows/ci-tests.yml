@@ -132,7 +132,7 @@ jobs:
 
       - name: Update sticky PR comment
         if: ${{ always() && github.event_name == 'pull_request' }}
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: ci-tests-results
           path: ci-pr-comment.md
