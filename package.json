@@ -33,7 +33,7 @@
     "fuzzysort": "^4.0.2",
     "graphql": "^17.1.0",
     "meow": "^14.1.0",
-    "mysql2": "^3.26.6",
+    "mysql2": "^3.27.0",
     "n-readlines": "^3.4.0",
     "node-7z": "^3.0.0",
     "ora": "^10.0.0",
@@ -61,8 +61,8 @@
     "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
     "semantic-release": "^26.0.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.0"
   },
   "overrides": {
